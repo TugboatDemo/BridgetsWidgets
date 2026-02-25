@@ -83,8 +83,10 @@ services:
     #        - vendor/bin/drush -r "${DOCROOT}" config:set stage_file_proxy.settings origin nginx.main.demo-lullabot-drupalfull.us2.amazee.io
     #        - vendor/bin/drush cache:rebuild
 
+    # Visual diff configuration
     urls:
       - /
+      - /pricing
 
     visualdiff:
       threshold: 95
